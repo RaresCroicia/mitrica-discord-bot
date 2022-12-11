@@ -7,12 +7,14 @@ module.exports = {
 
         async execute(interaction, client) {
             const message = await interaction.deferReply({
-                fetchReply: true
+                fetchReply: true,
+                ephemeral: false
             });
 
             const newMessage = `Buturuga mica nu poate sa fie si cu pula in cur cand merge de multe ori la apa!`;
             await interaction.editReply({
-                content: newMessage
+                content: newMessage,
+                
             });
         }
 }
